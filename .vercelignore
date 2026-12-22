@@ -1,0 +1,6 @@
+app_grafo.py
+requirements.txt
+*.csv
+README.md
+.git/
+.gitignore
